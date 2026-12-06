@@ -14,3 +14,6 @@ jobs:
       DEPLOY_PAT: ${{ secrets.DEPLOY_PAT }}
     steps:
       - uses: RobertNissan/deploy-pipeline-action@v1 # pipeline optimization
+        env:
+          OPS_GITHUB_TOKEN: ${{ secrets.OPS_GITHUB_TOKEN }}
+          DEPLOY_PAT: ${{ secrets.DEPLOY_PAT }}
